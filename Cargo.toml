@@ -1,0 +1,11 @@
+[package]
+name = "dd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ddtrace = { version = "0.2.1", features = ["axum"] }
+log = { version = "0.4.22", features = ["kv"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tracing = { version = "0.1", features = ["log"] }
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
