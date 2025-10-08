@@ -4,8 +4,11 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-ddtrace = { version = "0.2.1", features = ["axum"] }
+ddtrace = { version = "0.2.1", features = ["axum"], path="/Users/anlj/github/Validus-Risk-Management/ddtrace" }
 log = { version = "0.4.22", features = ["kv"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 tracing = { version = "0.1", features = ["log"] }
-tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+tracing-subscriber = { version = "0.3",default-features = false, features = ["env-filter", "json", "fmt"] }
+opentelemetry-otlp = { version = "0.31.0", features = ["grpc-tonic"] }
+opentelemetry_sdk = "0.31.0"
+opentelemetry-appender-log = "0.31.0"
