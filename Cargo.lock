@@ -235,6 +235,7 @@ dependencies = [
 [[package]]
 name = "ddtrace"
 version = "0.2.1"
+source = "git+https://github.com/apljungquist/ddtrace.git?branch=no-default-features#8eeb2fb3e93b4e2f114b453ee766d62a8e785c71"
 dependencies = [
  "axum-tracing-opentelemetry",
  "chrono",
